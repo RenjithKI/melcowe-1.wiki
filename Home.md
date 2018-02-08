@@ -26,3 +26,11 @@ git pull origin feature/master
 git push
 
 git stash
+
+_______________
+git branch master
+git pull origin master  OR git fetch origin master
+git merge FETCH_HEAD
+
+
+
